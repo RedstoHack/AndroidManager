@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icon_bg_blue">#1565C0</color>
+    <color name="icon_bg_emerald">#00897B</color>
+    <color name="icon_bg_sunset">#F4511E</color>
+    <color name="icon_bg_violet">#6A1B9A</color>
+    <color name="icon_bg_crimson">#C62828</color>
+    <color name="icon_bg_graphite">#263238</color>
+    <color name="icon_bg_midnight">#0D1B2A</color>
+    <color name="icon_bg_light">#FFFFFF</color>
+    <color name="icon_bg_mint">#E0F2F1</color>
+    <color name="icon_bg_rose">#AD1457</color>
+    <color name="icon_bg_lime">#1B5E20</color>
+    <color name="icon_bg_amoled">#000000</color>
+</resources>
